@@ -1,0 +1,27 @@
+Job Title: Data Analyst (Business Intelligence)
+
+About the Role:
+We are looking for a Data Analyst who can build dashboards and reports, work with stakeholders, and support business decisions using data.
+
+Responsibilities:
+- Write SQL queries to extract and analyze data from relational databases
+- Build dashboards and reports in Power BI
+- Work extensively with Excel for data cleaning, pivots, and analysis
+- Define KPIs and communicate insights clearly to business teams
+- Perform data cleaning and validation to ensure data quality
+
+Must-have skills:
+- SQL
+- Excel
+- Power BI
+
+Nice-to-have skills:
+- Python (pandas, numpy)
+- Tableau
+- Statistics / A/B testing
+
+Minimum experience:
+- 2+ years of relevant experience (internships count if the work is strong)
+
+Location:
+Remote / Hybrid

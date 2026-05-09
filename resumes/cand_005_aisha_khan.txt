@@ -1,0 +1,17 @@
+AISHA KHAN
+Python Developer | Hyderabad, India
+Email: aisha.khan@email.com | Phone: +91-90000-00005
+
+SUMMARY
+Python developer with 3 years of experience building APIs and automation scripts. Interested in data engineering.
+
+SKILLS
+Python, FastAPI, Flask, Git, Docker, Linux, Regex, SQL (basic), PostgreSQL (basic)
+
+EXPERIENCE
+Python Developer — SaaS Company (2022 - Present)
+- Built FastAPI services and integrated with databases.
+- Implemented ETL scripts for internal data pipelines.
+
+EDUCATION
+B.Tech Information Technology

@@ -1,0 +1,20 @@
+RAHUL VERMA
+BI / Data Analyst | Bengaluru, India
+Email: rahul.verma@email.com | Phone: +91-90000-00002
+
+SUMMARY
+Business Intelligence analyst with 4 years of experience. Strong in SQL, Power BI, Excel, and dashboarding.
+Comfortable working with stakeholders and defining KPIs.
+
+SKILLS
+SQL, PostgreSQL, Excel, Power BI, DAX, Power Query, Data Modeling, KPI, Reporting, Data Quality
+Python (pandas), Tableau (basic), Git, Linux
+
+EXPERIENCE
+BI Analyst — FinTech Co. (2020 - Present)
+- Built Power BI dashboards for customer funnel and revenue KPIs.
+- Wrote SQL for data extraction and reconciliation across systems.
+- Worked with stakeholders to translate business requirements into dashboards.
+
+EDUCATION
+B.Sc. Statistics

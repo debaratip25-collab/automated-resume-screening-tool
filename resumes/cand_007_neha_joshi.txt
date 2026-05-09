@@ -1,0 +1,20 @@
+NEHA JOSHI
+Junior Data Analyst | Ahmedabad, India
+Email: neha.joshi@email.com | Phone: +91-90000-00007
+
+SUMMARY
+Junior data analyst with 2+ yrs experience. Worked on dashboards in PowerBI and advanced MS Excel analysis.
+Comfortable writing SQL queries for analysis.
+
+SKILLS
+PowerBI, MS Excel, SQL, Data analysis, Data visualization, KPI, Reporting
+Python (pandas) - beginner
+
+EXPERIENCE
+Junior Data Analyst — E-commerce Co. (2023 - Present)
+- Created dashboards in PowerBI for category sales and returns.
+- Wrote SQL to analyze customer cohorts and revenue.
+- Improved data quality by validating source reports.
+
+EDUCATION
+B.Sc. Computer Science

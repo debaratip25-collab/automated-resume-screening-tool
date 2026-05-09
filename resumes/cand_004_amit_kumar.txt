@@ -1,0 +1,20 @@
+AMIT KUMAR
+Reporting Analyst | Delhi, India
+Email: amit.kumar@email.com | Phone: +91-90000-00004
+
+SUMMARY
+Reporting analyst with 2.5 years experience building dashboards and reports for operations teams.
+Strong in Excel and Power BI, basic SQL for data extraction.
+
+SKILLS
+Excel, Power BI, DAX, Power Query, Dashboarding, Reporting, KPI
+SQL (basic), Data Cleaning, Documentation, Stakeholder Management
+
+EXPERIENCE
+Reporting Analyst — Operations Co. (2022 - Present)
+- Built Power BI dashboards for daily operational monitoring.
+- Used Excel pivots and formulas to support weekly reporting.
+- Wrote basic SQL queries (select, where, group by) to extract data.
+
+EDUCATION
+MBA

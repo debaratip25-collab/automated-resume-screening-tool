@@ -1,0 +1,18 @@
+VIKRAM MEHTA
+Analytics Associate | Chennai, India
+Email: vikram.mehta@email.com | Phone: +91-90000-00008
+
+SUMMARY
+Analytics associate with 2 yrs of experience in reporting and dashboarding.
+
+SKILLS
+SQL, Excel, Power  BI, Tableau, Data Visualization, Reporting, Statistics
+
+EXPERIENCE
+Analytics Associate — Healthcare Co. (2023 - Present)
+- Built Tableau dashboards for patient operations metrics.
+- Used SQL and Excel to generate weekly KPI reports.
+- Supported ad-hoc analysis for stakeholders.
+
+EDUCATION
+B.Sc. Statistics

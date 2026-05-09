@@ -1,0 +1,19 @@
+SNEHA NAIR
+Data Analyst | Pune, India
+Email: sneha.nair@email.com | Phone: +91-90000-00003
+
+SUMMARY
+Data analyst with 2 years of experience in SQL and Excel. Focused on reporting, KPI tracking, and data cleaning.
+Learning Power BI and Tableau.
+
+SKILLS
+SQL, MySQL, Excel (pivots, charts), Data Cleaning, Reporting, Data Visualization
+Python (pandas), Statistics, Communication
+
+EXPERIENCE
+Data Analyst — Logistics Startup (2023 - Present)
+- Maintained Excel-based KPI trackers and weekly reporting.
+- Wrote SQL queries to pull shipment and delivery performance data.
+
+EDUCATION
+B.Sc. Mathematics

@@ -1,0 +1,70 @@
+# Core data/analytics
+sql
+mysql
+postgresql
+sqlite
+microsoft sql server
+excel
+power bi
+tableau
+google sheets
+data analysis
+data analytics
+data visualization
+dashboarding
+reporting
+etl
+data cleaning
+data wrangling
+data modeling
+data quality
+kpi
+a/b testing
+statistics
+hypothesis testing
+
+# Python + DS
+python
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+jupyter
+fastapi
+flask
+streamlit
+regex
+
+# Cloud + tools
+aws
+gcp
+azure
+docker
+kubernetes
+git
+github
+linux
+windows
+bash
+
+# BI / enterprise
+dax
+power query
+ssrs
+ssas
+
+# Data engineering extras
+airflow
+dbt
+spark
+hadoop
+kafka
+
+# Soft / process
+communication
+stakeholder management
+documentation
+agile
+jira
+problem solving

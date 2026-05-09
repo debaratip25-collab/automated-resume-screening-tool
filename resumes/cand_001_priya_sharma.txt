@@ -1,0 +1,24 @@
+PRIYA SHARMA
+Data Analyst | Mumbai, India
+Email: priya.sharma@email.com | Phone: +91-90000-00001 | LinkedIn: linkedin.com/in/priyasharma
+
+SUMMARY
+Data Analyst with 3+ years of experience in SQL, Excel, and Power BI. Built KPI dashboards for sales and operations teams.
+Strong in data cleaning, reporting automation, and stakeholder communication.
+
+SKILLS
+SQL, MySQL, Excel (Pivot Tables, VLOOKUP, Power Query), Power BI (DAX, Power Query), Data Cleaning, Data Visualization, KPI Reporting
+Python (pandas, numpy), Git, Jira
+
+EXPERIENCE
+Data Analyst — ABC Retail Pvt Ltd (2022 - Present)
+- Wrote SQL queries (joins, CTEs) for weekly performance reporting.
+- Built Power BI dashboards for sales KPIs and inventory KPIs.
+- Automated Excel-based reports using Power Query and templates.
+
+Business Analyst Intern — XYZ Services (2021 - 2022)
+- Supported reporting and data validation.
+- Created Excel dashboards for operational tracking.
+
+EDUCATION
+B.Tech in Computer Science

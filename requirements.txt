@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+pydantic
+pandas
+numpy
+pdfminer.six
+python-docx
+rapidfuzz
+scikit-learn
+sentence-transformers
+mysql-connector-python
+python-multipart
